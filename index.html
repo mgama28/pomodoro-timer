@@ -8,8 +8,41 @@
 
     <body>
         <div class="app">
-            <p>Test App</p>
-            <button id="testbttn">Button</button>
+            <div class="calendar-container">
+                <div class="calendar-header">
+                    <div class="nav-buttons">
+                        <button class="nav-btn" id="prev-month"><i class="fas fa-chevron-left"></button>
+                        <button class="nav-btn" id="next-month"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="month-year" id="month-year">January 2026</div>
+                </div>
+
+                <div class="weekdays">
+                    <div class="weekday">Sun</div>
+                    <div class="weekday">Mon</div>
+                    <div class="weekday">Tues</div>
+                    <div class="weekday">Wed</div>
+                    <div class="weekday">Thu</div>
+                    <div class="weekday">Fri</div>
+                    <div class="weekday">Sat</div>
+                </div>
+
+                <div class="calendar-footer">
+                    <button class="today-btn" id="today-btn">Today</button>
+                    <div class="event-indicator">Circle</div>
+                    <span>Has events</span>
+                </div>
+            </div>
+        </div>
+
+        <!--Event Panel-->
+        <div class="event-panel" id="event-panel">
+            <div class="event-header">
+                <div class="event-date" id="event-date">Select a date</div>
+            </div>
+            <div class="event-list" id="event-list">
+                <div class="no-events">Select a date with events to view them here</div>
+            </div>
         </div>
 
         <script src="script.js"></script>
